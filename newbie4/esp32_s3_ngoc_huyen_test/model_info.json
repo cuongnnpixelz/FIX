@@ -1,0 +1,458 @@
+{
+  "source": "https://huggingface.co/ngocthien/tihon-tts",
+  "source_sha256": "9a48a0b73a3d1be23e18bf8344c7f481deb77b400ad10dbf7866c3b635cd814e",
+  "voice": "ngochuyen",
+  "voice_id": 0,
+  "fp32_parameter_count": 96592,
+  "weight_bytes": 386368,
+  "tensor_shapes": {
+    "components.0.weight": [
+      25,
+      56
+    ],
+    "components.1.weight": [
+      2,
+      56
+    ],
+    "components.2.weight": [
+      15,
+      56
+    ],
+    "components.3.weight": [
+      11,
+      56
+    ],
+    "components.4.weight": [
+      6,
+      56
+    ],
+    "components.5.weight": [
+      4,
+      56
+    ],
+    "components.6.weight": [
+      6,
+      56
+    ],
+    "context.gru.bias_hh_l0": [
+      84
+    ],
+    "context.gru.bias_hh_l0_reverse": [
+      84
+    ],
+    "context.gru.bias_ih_l0": [
+      84
+    ],
+    "context.gru.bias_ih_l0_reverse": [
+      84
+    ],
+    "context.gru.weight_hh_l0": [
+      84,
+      28
+    ],
+    "context.gru.weight_hh_l0_reverse": [
+      84,
+      28
+    ],
+    "context.gru.weight_ih_l0": [
+      84,
+      56
+    ],
+    "context.gru.weight_ih_l0_reverse": [
+      84,
+      56
+    ],
+    "context.norm.bias": [
+      56
+    ],
+    "context.norm.weight": [
+      56
+    ],
+    "decoder.depthwise.0.bias": [
+      56
+    ],
+    "decoder.depthwise.0.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.1.bias": [
+      56
+    ],
+    "decoder.depthwise.1.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.2.bias": [
+      56
+    ],
+    "decoder.depthwise.2.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.3.bias": [
+      56
+    ],
+    "decoder.depthwise.3.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.4.bias": [
+      56
+    ],
+    "decoder.depthwise.4.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.5.bias": [
+      56
+    ],
+    "decoder.depthwise.5.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.6.bias": [
+      56
+    ],
+    "decoder.depthwise.6.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.7.bias": [
+      56
+    ],
+    "decoder.depthwise.7.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.depthwise.8.bias": [
+      56
+    ],
+    "decoder.depthwise.8.weight": [
+      56,
+      1,
+      5
+    ],
+    "decoder.ffns.0.down.bias": [
+      56
+    ],
+    "decoder.ffns.0.down.weight": [
+      56,
+      112,
+      1
+    ],
+    "decoder.ffns.0.up.bias": [
+      112
+    ],
+    "decoder.ffns.0.up.weight": [
+      112,
+      56,
+      1
+    ],
+    "decoder.ffns.1.down.bias": [
+      56
+    ],
+    "decoder.ffns.1.down.weight": [
+      56,
+      112,
+      1
+    ],
+    "decoder.ffns.1.up.bias": [
+      112
+    ],
+    "decoder.ffns.1.up.weight": [
+      112,
+      56,
+      1
+    ],
+    "decoder.ffns.2.down.bias": [
+      56
+    ],
+    "decoder.ffns.2.down.weight": [
+      56,
+      112,
+      1
+    ],
+    "decoder.ffns.2.up.bias": [
+      112
+    ],
+    "decoder.ffns.2.up.weight": [
+      112,
+      56,
+      1
+    ],
+    "decoder.input_proj.bias": [
+      56
+    ],
+    "decoder.input_proj.weight": [
+      56,
+      58,
+      1
+    ],
+    "decoder.norms.0.bias": [
+      56
+    ],
+    "decoder.norms.0.weight": [
+      56
+    ],
+    "decoder.norms.1.bias": [
+      56
+    ],
+    "decoder.norms.1.weight": [
+      56
+    ],
+    "decoder.norms.2.bias": [
+      56
+    ],
+    "decoder.norms.2.weight": [
+      56
+    ],
+    "decoder.norms.3.bias": [
+      56
+    ],
+    "decoder.norms.3.weight": [
+      56
+    ],
+    "decoder.norms.4.bias": [
+      56
+    ],
+    "decoder.norms.4.weight": [
+      56
+    ],
+    "decoder.norms.5.bias": [
+      56
+    ],
+    "decoder.norms.5.weight": [
+      56
+    ],
+    "decoder.norms.6.bias": [
+      56
+    ],
+    "decoder.norms.6.weight": [
+      56
+    ],
+    "decoder.norms.7.bias": [
+      56
+    ],
+    "decoder.norms.7.weight": [
+      56
+    ],
+    "decoder.norms.8.bias": [
+      56
+    ],
+    "decoder.norms.8.weight": [
+      56
+    ],
+    "decoder.out_norm.bias": [
+      56
+    ],
+    "decoder.out_norm.weight": [
+      56
+    ],
+    "duration.depthwise.bias": [
+      56
+    ],
+    "duration.depthwise.weight": [
+      56,
+      1,
+      5
+    ],
+    "duration.norm.bias": [
+      56
+    ],
+    "duration.norm.weight": [
+      56
+    ],
+    "duration.out.bias": [
+      1
+    ],
+    "duration.out.weight": [
+      1,
+      32,
+      1
+    ],
+    "duration.proj1.bias": [
+      32
+    ],
+    "duration.proj1.weight": [
+      32,
+      56,
+      1
+    ],
+    "duration.proj2.bias": [
+      32
+    ],
+    "duration.proj2.weight": [
+      32,
+      32,
+      1
+    ],
+    "encoder.depthwise.bias": [
+      56
+    ],
+    "encoder.depthwise.weight": [
+      56,
+      1,
+      5
+    ],
+    "encoder.ffn.down.bias": [
+      56
+    ],
+    "encoder.ffn.down.weight": [
+      56,
+      112,
+      1
+    ],
+    "encoder.ffn.up.bias": [
+      112
+    ],
+    "encoder.ffn.up.weight": [
+      112,
+      56,
+      1
+    ],
+    "encoder.glu_proj.bias": [
+      112
+    ],
+    "encoder.glu_proj.weight": [
+      112,
+      56,
+      1
+    ],
+    "encoder.norm_conv.0.bias": [
+      56
+    ],
+    "encoder.norm_conv.0.weight": [
+      56
+    ],
+    "encoder.norm_conv.1.bias": [
+      56
+    ],
+    "encoder.norm_conv.1.weight": [
+      56
+    ],
+    "encoder.norm_conv.2.bias": [
+      56
+    ],
+    "encoder.norm_conv.2.weight": [
+      56
+    ],
+    "encoder.norm_conv.3.bias": [
+      56
+    ],
+    "encoder.norm_conv.3.weight": [
+      56
+    ],
+    "encoder.norm_ffn.0.bias": [
+      56
+    ],
+    "encoder.norm_ffn.0.weight": [
+      56
+    ],
+    "encoder.norm_ffn.1.bias": [
+      56
+    ],
+    "encoder.norm_ffn.1.weight": [
+      56
+    ],
+    "encoder.norm_ffn.2.bias": [
+      56
+    ],
+    "encoder.norm_ffn.2.weight": [
+      56
+    ],
+    "encoder.norm_ffn.3.bias": [
+      56
+    ],
+    "encoder.norm_ffn.3.weight": [
+      56
+    ],
+    "f0_mean": [
+      1
+    ],
+    "f0_std": [
+      1
+    ],
+    "head.bias": [
+      66
+    ],
+    "head.weight": [
+      66,
+      56,
+      1
+    ],
+    "pitch.depthwise.bias": [
+      56
+    ],
+    "pitch.depthwise.weight": [
+      56,
+      1,
+      5
+    ],
+    "pitch.norm.bias": [
+      56
+    ],
+    "pitch.norm.weight": [
+      56
+    ],
+    "pitch.out.bias": [
+      1
+    ],
+    "pitch.out.weight": [
+      1,
+      32,
+      1
+    ],
+    "pitch.proj1.bias": [
+      32
+    ],
+    "pitch.proj1.weight": [
+      32,
+      56,
+      1
+    ],
+    "pitch.proj2.bias": [
+      32
+    ],
+    "pitch.proj2.weight": [
+      32,
+      32,
+      1
+    ],
+    "pitch_embedding.bias": [
+      56
+    ],
+    "pitch_embedding.weight": [
+      56,
+      1,
+      1
+    ],
+    "roles.weight": [
+      6,
+      56
+    ],
+    "sigma_raw": [],
+    "speaker_embedding.weight": [
+      1,
+      56
+    ],
+    "speaker_film.weight": [
+      1,
+      1120
+    ],
+    "synth.fir": [
+      65
+    ],
+    "synth.harmonic_phase": [
+      80
+    ]
+  },
+  "license": "CC BY-NC 4.0; see upstream/NOTICE and upstream/README.md"
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "Host C++ equivalence. S3 speed and listening not measured.",
+  "tokenizer_cases": 1016,
+  "rejected_invalid_input_cases": 6,
+  "acoustic_cases": [
+    {
+      "text": "Xin chào. Tôi cảm ơn bạn.",
+      "frames": 210,
+      "f0_max_error_hz": 0.0001220703125,
+      "other_head_max_error": 8.58306884765625e-06,
+      "dsp_correlation": 0.9999999999884138,
+      "dsp_rms_error": 6.362113822433457e-07
+    },
+    {
+      "text": "Bạn tên gì?",
+      "frames": 107,
+      "f0_max_error_hz": 0.0001068115234375,
+      "other_head_max_error": 7.62939453125e-06,
+      "dsp_correlation": 0.9999999853446943,
+      "dsp_rms_error": 2.5074545192182995e-05
+    },
+    {
+      "text": "Bạn khỏe không?",
+      "frames": 108,
+      "f0_max_error_hz": 9.1552734375e-05,
+      "other_head_max_error": 1.049041748046875e-05,
+      "dsp_correlation": 0.9999999899834275,
+      "dsp_rms_error": 1.8430575437378138e-05
+    },
+    {
+      "text": "Tôi tên là Ngọc Huyền.",
+      "frames": 138,
+      "f0_max_error_hz": 0.000152587890625,
+      "other_head_max_error": 8.58306884765625e-06
+    },
+    {
+      "text": "Tôi ăn cơm.",
+      "frames": 108,
+      "f0_max_error_hz": 0.0001068115234375,
+      "other_head_max_error": 6.67572021484375e-06
+    },
+    {
+      "text": "Bạn ở đâu?",
+      "frames": 98,
+      "f0_max_error_hz": 0.0001068115234375,
+      "other_head_max_error": 7.62939453125e-06
+    },
+    {
+      "text": "Tuyệt vời!",
+      "frames": 77,
+      "f0_max_error_hz": 0.0001068115234375,
+      "other_head_max_error": 1.430511474609375e-05
+    },
+    {
+      "text": "Tôi 20 tuổi.",
+      "frames": 116,
+      "f0_max_error_hz": 0.0001220703125,
+      "other_head_max_error": 8.58306884765625e-06
+    },
+    {
+      "text": "Xin chào!",
+      "frames": 85,
+      "f0_max_error_hz": 0.0001220703125,
+      "other_head_max_error": 1.33514404296875e-05
+    },
+    {
+      "text": "Hôm nay trời đẹp.",
+      "frames": 120,
+      "f0_max_error_hz": 0.0001220703125,
+      "other_head_max_error": 6.67572021484375e-06
+    }
+  ],
+  "voice": "ngochuyen"
+}

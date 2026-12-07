@@ -1,0 +1,39 @@
+Added Component: Designator=C?(RAD-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Radial Cap, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "RAD-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Added Component: Designator=MK?(MIC_ICS-43432)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ICS-43432/TDK+InvenSense/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TDK InvenSense"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ICS-43432"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/ICS-43432/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ICS-43432/TDK+InvenSense/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=C?-1
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=C?-2
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=MK?-1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=MK?-3
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=MK?-4
+Change Net Name : Old Net Name=NetESP32-S3_J1_21 New Net Name=NetC?_2
+Change Net Name : Old Net Name=NetESP32-S3_J1_22 New Net Name=NetC?_1
+Added Pin To Net: NetName=NetESP32-S3_J1_14 Pin=ESP32-S3-J1_14
+Added Pin To Net: NetName=NetESP32-S3_J1_14 Pin=MK?-7
+Added Net: Name=NetESP32-S3_J1_14
+Added Pin To Net: NetName=NetESP32-S3_J1_15 Pin=ESP32-S3-J1_15
+Added Pin To Net: NetName=NetESP32-S3_J1_15 Pin=MK?-6
+Added Net: Name=NetESP32-S3_J1_15
+Added Pin To Net: NetName=NetESP32-S3_J1_16 Pin=ESP32-S3-J1_16
+Added Pin To Net: NetName=NetESP32-S3_J1_16 Pin=MK?-5
+Added Net: Name=NetESP32-S3_J1_16
+Added Member To Class: ClassName=Sheet1 Member=Component C? Cap
+Added Member To Class: ClassName=Sheet1 Member=Component ESP32-S3 ESP32-S3-DEVKITC-1-N8R8
+Added Member To Class: ClassName=Sheet1 Member=Component MK? ICS-43432
+Added Member To Class: ClassName=Sheet1 Member=Component PLEX2 Header 2
+Added Room: Name=Sheet1

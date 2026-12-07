@@ -1,0 +1,9 @@
+.bridge-venv/
+.runtime/
+.firmware-build/
+.firmware-com-build/
+.firmware-cache/
+__pycache__/
+*.py[cod]
+debug.log
+/esp32_s3_gang_tay_16_tu/firmware/tft_wifi.local.h

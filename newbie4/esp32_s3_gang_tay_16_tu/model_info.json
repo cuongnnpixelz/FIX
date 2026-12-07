@@ -1,0 +1,30 @@
+{
+  "source_model": "C:\\Users\\Admin\\Downloads\\newbie4\\SmartSignLanguage\\models\\sequence_5_100hz_U4_U5_U6_U7_16words_extra_trees_20261119_english_eval",
+  "model_sha256": "f8dbcc9d8c4e1d185667c049c665c0e6d21cd350b289c0ad32f2b3b056c62f3b",
+  "trees": 300,
+  "nodes": 52822,
+  "classes": [
+    "AN",
+    "BAN",
+    "BUON_BA",
+    "CAM_ON",
+    "CHAO",
+    "DANG_LAM",
+    "DI_DAU",
+    "GI",
+    "KHOE",
+    "NONE",
+    "O_DAU",
+    "TEN",
+    "THICH",
+    "TOI",
+    "NEED_HELP",
+    "CAN_I_HELP_YOU",
+    "TUYET_VOI"
+  ],
+  "features": 2850,
+  "node_bytes": 12,
+  "model_table_bytes": 634464,
+  "conversion": "pure leaf votes, float32 downward thresholds; no retraining",
+  "evaluation_scope": "within_session_trial_holdout"
+}

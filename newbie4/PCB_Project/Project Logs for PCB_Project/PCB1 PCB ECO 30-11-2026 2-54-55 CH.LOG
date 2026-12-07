@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetESP32-S3_J1_10 Pin=MPU-3
+Added Pin To Net: NetName=NetESP32-S3_J1_10 Pin=MPU-4
+Added Pin To Net: NetName=NetESP32-S3_J1_11 Pin=ESP32-S3-J1_11
+Added Pin To Net: NetName=NetESP32-S3_J1_11 Pin=MPU-3
+Added Net: Name=NetESP32-S3_J1_11
+Added Member To Class: ClassName=Sheet1 Member=Component PLEX1 Header 2
+Added Member To Class: ClassName=Sheet1 Member=Component R1 Res1
+Added Member To Class: ClassName=Sheet1 Member=Component R3 Res1
+Added Room: Name=Sheet1

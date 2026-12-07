@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-20",
+  "target": "ESP32-S3 N16R8",
+  "core": "esp32:esp32 2.0.14",
+  "program_bytes": 1470689,
+  "app_partition_bytes": 3145728,
+  "static_ram_bytes": 35440,
+  "linker_ram_remaining_bytes": 292240,
+  "sketch_sha256": "34d27f9b8925a68ec7098f253a84391b384ab714932699c622352a268a6f926e",
+  "binary_sha256": "16a6c2aa6ccfccbdbd0b31b8c11902a32d919addfa5d7f6a160bcaf1cb06c1f7",
+  "text": "Xin ch\u00e0o. T\u00f4i c\u1ea3m \u01a1n b\u1ea1n.",
+  "voice": "vi",
+  "voice_rate": 150,
+  "initial_digital_gain_percent": 50,
+  "pins": {
+    "BCLK": 17,
+    "LRC": 18,
+    "DIN": 21
+  },
+  "hardware_uploaded": false,
+  "hardware_listening_test": false,
+  "scope": "Compiled only; flash/RAM numbers do not measure runtime heap usage."
+}

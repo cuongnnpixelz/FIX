@@ -1,0 +1,10 @@
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=ESP32-S3-J1_22
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=ESP32-S3-J3_21
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=ESP32-S3-J3_22
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=MAX-JP1_2
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=MPU-2
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=PIN-1
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=TFT-2
+Change Net Name : Old Net Name=NetESP32-S3_J3_1 New Net Name=NetESP32-S3_J1_22
+Added Member To Class: ClassName=Sheet1 Member=Component ESP32-S3 ESP32-S3-DEVKITC-1-N8R8
+Added Room: Name=Sheet1

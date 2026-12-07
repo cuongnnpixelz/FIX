@@ -1,0 +1,110 @@
+/* Responsive layout kept after the shared desktop theme. */
+[hidden] { display: none !important; }
+.hardware-panel { min-width: 0; max-width: 100%; }
+.hardware-panel summary { cursor: pointer; font-size: 12px; padding: 8px; color: var(--text-muted); }
+.hardware-panel-body { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.header-actions { flex-wrap: wrap; min-width: 0; max-width: 100%; }
+.tft-controls { flex-wrap: wrap; min-width: 0; }
+.esp32-controls input { flex: 1 1 120px; min-width: 120px; }
+.tft-stats-badge { overflow-wrap: anywhere; }
+html { -webkit-text-size-adjust: 100%; }
+button, input, select, textarea { font-family: inherit; }
+body:has(.modal-overlay.open) { overflow: hidden; }
+
+@media (max-width: 768px), (pointer: coarse) and (max-width: 1100px) {
+  .app-header { flex-direction: column; align-items: stretch; gap: 8px; }
+  .header-center-controls { order: 2; width: 100%; }
+  .header-actions { order: 3; width: 100%; margin: 0; }
+  .sub-partners, .character-selector, #export-model-btn, label[for="custom-model-input"] { display: none; }
+  .brand-section { width: 100%; }
+  .app-header { padding: calc(10px + env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 10px max(12px, env(safe-area-inset-left)); }
+  .brand-section { justify-content: flex-start; }
+  .brand-text { margin-left: 0; }
+  .header-actions { justify-content: flex-start; gap: 8px; }
+  .header-actions .pill-action-btn, #learner-modal-btn, #theme-toggle-btn, #info-modal-btn { height: auto; min-height: 44px; font-size: 13px; }
+  #info-modal-btn { width: 44px; min-width: 44px; margin-left: auto; }
+  .hardware-panel { order: 5; width: 100%; border: 1px solid var(--border-subtle); border-radius: 8px; }
+  .hardware-panel summary { min-height: 44px; padding: 12px; font-size: 13px; }
+  .hardware-panel-body { padding: 0 8px 8px; flex-direction: column; }
+  .esp32-controls, .tft-controls { flex: none; width: 100%; max-width: none; padding: 6px; gap: 6px; }
+  .esp32-controls input { width: auto !important; font-size: 16px !important; height: 44px; }
+  .esp32-controls button { flex: 0 0 auto; }
+  .tft-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #tft-fps-select, #tft-quality-select, #tft-invert-btn, #tft-rotate-btn, #tft-preview-toggle-btn { display: block !important; min-height: 44px; max-width: 100%; font-size: 16px; }
+  .tft-stats-badge { max-width: none; white-space: normal; grid-column: 1 / -1; font-size: 12px; }
+  .tft-monitor-dock { position: static; width: 100%; max-width: 100%; transform: none; }
+  #tft-preview-canvas { width: 100%; height: auto; }
+  .selector-capsule { display: grid; width: 100%; grid-template-columns: 58px minmax(0, 1fr); gap: 4px; padding: 6px 8px; }
+  .selector-capsule .capsule-arrow { display: none; }
+  .selector-capsule .modern-select { width: 100%; font-size: 16px; height: 44px; padding: 4px; }
+  .capsule-label { font-size: 11px; }
+
+  /* Reserve actual layout rows: no control or caption covers the signing hands. */
+  .viewport-wrapper { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(280px, 40svh) auto auto auto auto; height: auto; min-height: 0; max-height: none; flex: none; padding: 8px 12px 12px; gap: 8px; overflow: visible; }
+  .viewport-overlay { display: contents; }
+  #canvas-container { position: relative; inset: auto; grid-row: 3; grid-column: 1; width: 100%; height: 100%; min-height: 0; touch-action: pan-y; }
+  .stage-caption { position: static; grid-row: 1; grid-column: 1; align-self: center; width: calc(100% - 130px); flex-wrap: wrap; font-size: 9px; letter-spacing: .6px; }
+  .stage-caption > span:last-of-type { display: block; margin: 0; padding: 0; border: 0; font-size: 9px; }
+  .focus-button { position: static; grid-row: 1; grid-column: 1; justify-self: end; min-height: 44px; height: auto; font-size: 12px; }
+  .video-quote-overlay { position: static; grid-row: 2; grid-column: 1; margin: 0; width: 100%; min-width: 0; }
+  .video-quote-container { max-width: 100%; width: 100%; font-size: 14px; max-height: 100px; overflow-wrap: anywhere; padding: 4px; }
+  .video-quote-wrapper { min-width: 0; width: 100%; }
+  .quote-tokens { min-width: 0; }
+  .gloss-token-item { font-size: 13px; }
+  .ms-circular-spinner { position: relative; grid-row: 3; grid-column: 1; top: auto; left: auto; transform: none; align-self: center; justify-self: center; }
+  .camera-floating-dock, .poses-floating-dock { position: static; inset: auto; transform: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; width: 100%; grid-column: 1; }
+  .camera-floating-dock { grid-row: 4; }
+  .poses-floating-dock { grid-row: 5; }
+  .dock-header-tag, .pose-pill small { display: none; }
+  .cam-pill, .pose-pill { min-height: 44px; height: auto; min-width: 0; font-size: 12px; padding: 6px 4px; white-space: normal; text-align: center; }
+  .video-lower-sub-container { position: static; grid-row: 6; grid-column: 1; transform: none; width: 100%; margin: 0; }
+  .video-sub-box, .video-sub-banner { width: 100%; max-width: 100%; min-width: 0; overflow-wrap: anywhere; }
+  .video-sub-banner { font-size: 13px; padding: 10px; }
+  #notice { position: static; grid-row: 7; grid-column: 1; transform: none; width: 100%; max-width: 100%; font-size: 13px; overflow-wrap: anywhere; }
+
+  .app-control-dock { padding: 12px max(12px, env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); gap: 12px; }
+  .flags-carousel-row { order: 1; }
+  .bottom-action-row { order: 2; }
+  .hybrid-controls { order: 3; }
+  .hybrid-hint { order: 4; }
+  .translation-details { order: 5; }
+  .quick-presets-strip { order: 6; }
+  .playback-strip { order: 7; }
+  .hybrid-controls { gap: 8px; }
+  .hybrid-controls label { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; font-size: 13px; }
+  .hybrid-controls .modern-select { width: 100%; max-width: none; min-width: 0; font-size: 16px; height: 44px; }
+  #check-hybrid-btn { min-height: 44px; height: auto; font-size: 13px; }
+  #hybrid-status, .hybrid-hint { font-size: 12px; overflow-wrap: anywhere; }
+  .translation-details, .translation-details p, .translation-details summary { font-size: 13px; }
+  .translation-details p { max-height: none; }
+  .translation-details summary { padding: 6px 0; }
+  .flag-ball { width: 44px; height: 44px; min-width: 44px; }
+  .prodeaf-status-badge { min-width: 0; white-space: normal; font-size: 11px; }
+  .quick-presets-strip { display: grid; grid-auto-flow: column; grid-auto-columns: min(85%, 300px); align-items: stretch; padding: 2px 0 10px; scroll-snap-type: x proximity; }
+  .preset-chip { min-height: 44px; font-size: 13px; white-space: normal; text-align: left; scroll-snap-align: start; }
+  .speed-widget { order: 2; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .bottom-action-row { flex-wrap: wrap; }
+  .speed-widget { flex: 1 0 100%; width: 100%; }
+  .speed-title { grid-column: 1 / -1; font-size: 12px; }
+  .speed-toggle, .replay-circle-btn, #pause-btn { min-height: 44px; height: 44px; width: 100%; min-width: 0; font-size: 13px; }
+  #pause-btn { grid-column: span 2; }
+  .mic-cluster, .manual-input-cluster { order: 1; }
+  .mic-audio-meter { display: none; }
+  .manual-input-cluster { flex: 1 1 0; min-width: 0; max-width: none; }
+  .video-styled-input, .modern-input, .compact-select { font-size: 16px; }
+  .video-styled-input { height: 48px; padding-right: 50px; }
+  .video-send-btn { height: 44px; width: 44px; right: 2px; }
+  .playback-strip { flex-wrap: wrap; font-size: 11px; }
+  .demo-disclosure { display: block; flex-basis: 100%; margin: 0; }
+  .modal-card, .learner-modal-card { width: calc(100% - 24px); max-height: calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+  .modal-header { flex-shrink: 0; padding: 12px; }
+  .modal-close-btn { flex: 0 0 44px; min-width: 44px; min-height: 44px; }
+  .modal-body, .learner-modal-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 12px; }
+  .learner-tab-btn, .card-action-btn, .card-del-btn { min-height: 44px; font-size: 12px; }
+  .learner-tabs-nav { flex-shrink: 0; }
+  .sign-library-grid { grid-template-columns: minmax(0, 1fr); max-height: none; }
+  .presentation-mode .app-container { min-height: 100dvh; }
+  .presentation-mode .viewport-wrapper { min-height: 100svh; grid-template-rows: auto auto minmax(260px, 1fr) auto auto auto auto; }
+  .presentation-mode .app-control-dock { position: static; opacity: 1; }
+  .presentation-mode .video-lower-sub-container { bottom: auto; }
+}

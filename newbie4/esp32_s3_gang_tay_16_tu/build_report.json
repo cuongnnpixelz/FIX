@@ -1,0 +1,15 @@
+{
+  "target": "ESP32-S3 N16R8",
+  "core": "2.0.14",
+  "program_bytes": 1420413,
+  "app_partition_bytes": 3145728,
+  "static_ram_bytes": 116212,
+  "app_bin_sha256": "b67f2efedbcb2e7befd7eb26ff0c918ffb0e838cb02236a63f724745f8ac7109",
+  "none_end_windows": 10,
+  "window_samples": 150,
+  "step_samples": 25,
+  "speech_volume_percent": 100,
+  "speech_high_pass_hz": 225,
+  "speech_i2s_rate_hz": 48000,
+  "speech_peak_ceiling": 0.62
+}

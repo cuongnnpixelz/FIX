@@ -1,0 +1,177 @@
+Added Component: Designator=ESP32-S3(ESP32-S3-DEVKITC-1-N8R8)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N8R8/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-S3-DEVKITC-1-N8R8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N8R8/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=FLEX1(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=LS1(PIN2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "PIN2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "24-Mar-1999"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=MAX(MODULE_3006)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/3006/Adafruit+Industries/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Adafruit"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "3006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/3006/Adafruit+Industries/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=MPU(HDR1X8)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PIN(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PLEX2(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PLEX3(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PLEX4(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=PLEX5(HDR1X2)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R1(AXIAL-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R2(AXIAL-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R3(AXIAL-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R4(AXIAL-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R5(AXIAL-0.3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Axial Device, Thru-Hole; 2 Leads; 0.3 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=TFT(HDR1X14)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=ESP32-S3-J1_1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=FLEX1-1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=MPU-1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=PLEX2-1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=PLEX3-1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=PLEX4-1
+Added Pin To Net: NetName=NetESP32-S3_J1_1 Pin=PLEX5-1
+Added Net: Name=NetESP32-S3_J1_1
+Added Pin To Net: NetName=NetESP32-S3_J1_4 Pin=ESP32-S3-J1_4
+Added Pin To Net: NetName=NetESP32-S3_J1_4 Pin=FLEX1-2
+Added Pin To Net: NetName=NetESP32-S3_J1_4 Pin=R1-1
+Added Net: Name=NetESP32-S3_J1_4
+Added Pin To Net: NetName=NetESP32-S3_J1_5 Pin=ESP32-S3-J1_5
+Added Pin To Net: NetName=NetESP32-S3_J1_5 Pin=PLEX2-2
+Added Pin To Net: NetName=NetESP32-S3_J1_5 Pin=R2-1
+Added Net: Name=NetESP32-S3_J1_5
+Added Pin To Net: NetName=NetESP32-S3_J1_6 Pin=ESP32-S3-J1_6
+Added Pin To Net: NetName=NetESP32-S3_J1_6 Pin=PLEX3-2
+Added Pin To Net: NetName=NetESP32-S3_J1_6 Pin=R3-1
+Added Net: Name=NetESP32-S3_J1_6
+Added Pin To Net: NetName=NetESP32-S3_J1_7 Pin=ESP32-S3-J1_7
+Added Pin To Net: NetName=NetESP32-S3_J1_7 Pin=PLEX4-2
+Added Pin To Net: NetName=NetESP32-S3_J1_7 Pin=R4-1
+Added Net: Name=NetESP32-S3_J1_7
+Added Pin To Net: NetName=NetESP32-S3_J1_8 Pin=ESP32-S3-J1_8
+Added Pin To Net: NetName=NetESP32-S3_J1_8 Pin=PLEX5-2
+Added Pin To Net: NetName=NetESP32-S3_J1_8 Pin=R5-1
+Added Net: Name=NetESP32-S3_J1_8
+Added Pin To Net: NetName=NetESP32-S3_J1_9 Pin=ESP32-S3-J1_9
+Added Pin To Net: NetName=NetESP32-S3_J1_9 Pin=MPU-4
+Added Net: Name=NetESP32-S3_J1_9
+Added Pin To Net: NetName=NetESP32-S3_J1_10 Pin=ESP32-S3-J1_10
+Added Pin To Net: NetName=NetESP32-S3_J1_10 Pin=MPU-3
+Added Net: Name=NetESP32-S3_J1_10
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=ESP32-S3-J1_21
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=MAX-JP1_1
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=PIN-2
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=TFT-1
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=TFT-8
+Added Net: Name=NetESP32-S3_J1_21
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=ESP32-S3-J1_22
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=MAX-JP1_2
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=MPU-2
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=PIN-1
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=TFT-2
+Added Net: Name=NetESP32-S3_J1_22
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=ESP32-S3-J3_1
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=R1-2
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=R2-2
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=R3-2
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=R4-2
+Added Pin To Net: NetName=NetESP32-S3_J3_1 Pin=R5-2
+Added Net: Name=NetESP32-S3_J3_1
+Added Pin To Net: NetName=NetESP32-S3_J3_6 Pin=ESP32-S3-J3_6
+Added Pin To Net: NetName=NetESP32-S3_J3_6 Pin=TFT-3
+Added Net: Name=NetESP32-S3_J3_6
+Added Pin To Net: NetName=NetESP32-S3_J3_7 Pin=ESP32-S3-J3_7
+Added Pin To Net: NetName=NetESP32-S3_J3_7 Pin=TFT-4
+Added Net: Name=NetESP32-S3_J3_7
+Added Pin To Net: NetName=NetESP32-S3_J3_8 Pin=ESP32-S3-J3_8
+Added Pin To Net: NetName=NetESP32-S3_J3_8 Pin=TFT-5
+Added Net: Name=NetESP32-S3_J3_8
+Added Pin To Net: NetName=NetESP32-S3_J3_9 Pin=ESP32-S3-J3_9
+Added Pin To Net: NetName=NetESP32-S3_J3_9 Pin=TFT-6
+Added Net: Name=NetESP32-S3_J3_9
+Added Pin To Net: NetName=NetESP32-S3_J3_10 Pin=ESP32-S3-J3_10
+Added Pin To Net: NetName=NetESP32-S3_J3_10 Pin=TFT-7
+Added Net: Name=NetESP32-S3_J3_10
+Added Pin To Net: NetName=NetESP32-S3_J3_16 Pin=ESP32-S3-J3_16
+Added Pin To Net: NetName=NetESP32-S3_J3_16 Pin=MAX-JP1_5
+Added Net: Name=NetESP32-S3_J3_16
+Added Pin To Net: NetName=NetESP32-S3_J3_17 Pin=ESP32-S3-J3_17
+Added Pin To Net: NetName=NetESP32-S3_J3_17 Pin=MAX-JP1_6
+Added Net: Name=NetESP32-S3_J3_17
+Added Pin To Net: NetName=NetESP32-S3_J3_18 Pin=ESP32-S3-J3_18
+Added Pin To Net: NetName=NetESP32-S3_J3_18 Pin=MAX-JP1_7
+Added Net: Name=NetESP32-S3_J3_18
+Added Pin To Net: NetName=NetLS1_1 Pin=LS1-1
+Added Pin To Net: NetName=NetLS1_1 Pin=MAX-X1_2
+Added Net: Name=NetLS1_1
+Added Pin To Net: NetName=NetLS1_2 Pin=LS1-2
+Added Pin To Net: NetName=NetLS1_2 Pin=MAX-X1_1
+Added Net: Name=NetLS1_2
+Added Class: Name=Sheet1
+Added Room: Name=Sheet1

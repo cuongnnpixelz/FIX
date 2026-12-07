@@ -1,0 +1,5 @@
+Change Component Designator: OldDesignator=FLEX1 NewDesignator=FLEX5
+Change Component Designator: OldDesignator=PLEX2 NewDesignator=PLEX4
+Change Component Designator: OldDesignator=PLEX4 NewDesignator=PLEX2
+Change Component Designator: OldDesignator=PLEX5 NewDesignator=PLEX1
+Added Room: Name=Sheet1

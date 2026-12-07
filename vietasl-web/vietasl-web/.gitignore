@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+tools/
+.pnp
+.pnp.js
+
+# Build Outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Android build & caches
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/.idea/
+android/app/*.iml
+android/*.iml
+android/local.properties
+android/app/src/main/assets/public/

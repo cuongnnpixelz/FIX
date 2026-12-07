@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><title>TFT capture verification</title>
+<pre id="result">Running…</pre>
+<script type="module">
+import * as THREE from 'three';
+import { TFTFrameStreamer } from '../src/hardware/tftFrameStreamer.js';
+try {
+  const packets = [];
+  const bridge = { connected: true, setTftStreamer() {}, send: () => true, canSendBinary: () => true,
+    sendBinary: packet => { packets.push(packet); return true; } };
+  const streamer = new TFTFrameStreamer({ bridge });
+  const renderer = new THREE.WebGLRenderer(); renderer.setSize(320, 240);
+  document.body.append(renderer.domElement);
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(0x000000);
+  for (const [y, color] of [[1.5, 0x00ff00], [0, 0xff0000]]) {
+    const plane = new THREE.Mesh(new THREE.PlaneGeometry(8, 1.5), new THREE.MeshBasicMaterial({ color }));
+    plane.position.set(0, y, 0); scene.add(plane);
+  }
+  const check = (condition, msg) => { if (!condition) throw Error(msg); };
+  const captures = [];
+  for (const asyncReadback of [true, false]) {
+    packets.length = 0;
+    streamer.start(); streamer.handleReady({ protocol: 2, active: true, sessionId: streamer.sessionId, maxChunk: 4096, maxFrameSize: 65536 });
+    streamer.asyncReadback = asyncReadback;
+    await streamer.captureAndStreamFrame(renderer, scene);
+    check(streamer.state === 'WAITING_ACK', 'Capture failed: ' + streamer.state);
+    check(renderer.getRenderTarget() === null, 'Main render target not restored');
+    const jpeg = new Blob(packets.map(p => p.slice(20)), { type: 'image/jpeg' });
+    const bitmap = await createImageBitmap(jpeg);
+    check(bitmap.width === 320 && bitmap.height === 240, 'Wrong image size');
+    const canvas = document.createElement('canvas'); canvas.width = 320; canvas.height = 240;
+    const ctx = canvas.getContext('2d'); ctx.drawImage(bitmap, 0, 0);
+    const top = ctx.getImageData(160, 40, 1, 1).data;
+    const bottom = ctx.getImageData(160, 200, 1, 1).data;
+    check(top[1] > 200 && top[0] < 30 && bottom[0] > 200 && bottom[1] < 30, 'JPEG Y flip / colors incorrect');
+    captures.push({ asyncReadback, jpegBytes: jpeg.size, chunks: packets.length, top: [...top], bottom: [...bottom] });
+    bitmap.close(); streamer.stop();
+  }
+  streamer.dispose(); renderer.dispose();
+  window.qaResult = { pass: true, captures };
+} catch (error) { window.qaResult = { pass: false, error: error.stack }; }
+document.getElementById('result').textContent = JSON.stringify(window.qaResult);
+</script>

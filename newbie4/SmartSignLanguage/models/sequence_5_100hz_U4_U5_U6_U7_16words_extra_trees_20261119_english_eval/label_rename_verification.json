@@ -1,0 +1,7 @@
+{
+  "identical_predictions_after_label_mapping": 722,
+  "test_correct": 166,
+  "test_count": 170,
+  "u7_sensor_bytes_preserved": true,
+  "source_hashes_valid": true
+}

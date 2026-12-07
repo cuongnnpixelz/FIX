@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-20",
+  "target": "ESP32-S3 N16R8",
+  "core": "esp32:esp32 2.0.14",
+  "voice": "ngochuyen",
+  "implementation": "native CPU C++ FP32, offline, no NPU/API/Python at runtime",
+  "weight_bytes": 386368,
+  "program_bytes": 729101,
+  "app_partition_bytes": 3145728,
+  "program_partition_percent": 23.177496592203777,
+  "static_ram_bytes": 18788,
+  "linker_ram_remaining_bytes": 308892,
+  "runtime_psram_required": true,
+  "max_syllables": 32,
+  "max_frames": 750,
+  "hardware_uploaded": true,
+  "hardware_speed_measured": true,
+  "hardware_listening_test": false,
+  "pins": {
+    "BCLK": 17,
+    "LRC": 18,
+    "DIN": 21
+  },
+  "binary_sha256": "8fad2962a68f7010cd487b6b73e512e7531050ccdaeaa7211bb98d47d851f212",
+  "source_hashes": {
+    "acoustic.cpp": "624e9117016354be361bc1e4be6b7c2c0fc2ef2531ceb3d25fb002dd72a551be",
+    "ngoc_huyen.ino": "7bbfa2e67ce01fdad0b39861d810de2f1409ea6109533ff6cf410a87f9d86e24",
+    "synthesis.cpp": "1d254fea6d4fa5add0f89f9debedd39c9322ee9bbcbeafc606cbde0f90bea730",
+    "text.cpp": "70f811cc607aa8db87b64c0a85f9d5f156e681dc94aa328e9035a92530c2fb4a",
+    "tihon.h": "49e86599d0bd753dd0c47c2e6d59ca285f517f67fdeb4839728bff9436e0d131",
+    "unicode_fold.h": "92db0255ac115eac132bc5c0b26a5b44c281a9f8b3fb0164a4e0c7e5442256c6",
+    "weights.cpp": "ff661a3f6a4853061857f02ef1df5dcc7694ed0efffaf90ff44e29f2672568b2",
+    "weights.h": "ad6dcca5622a99d293e64e11fb023d7af2efd9b6b7f5734fb90e0261fcd45336"
+  },
+  "note": "Static RAM excludes dynamic working buffers; measure runtime on board.",
+  "serial_input_version": 2,
+  "serial_idle_timeout_ms": 250,
+  "benchmark": {
+    "text": "Tôi cảm ơn bạn nhiều",
+    "before_s": 5.98,
+    "after_s": 2.14,
+    "audio_s": 1.22,
+    "send_to_play_log_newline_s": 2.163,
+    "send_to_play_log_no_ending_s": 2.411,
+    "second_text": "Xin chào. Tôi cảm ơn bạn.",
+    "second_after_s": 3.76,
+    "second_audio_s": 2.23
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-20",
+  "libraries": [
+    {
+      "name": "arduino-audio-tools",
+      "commit": "1f1f0ded33ba543db92d480a87ec08f0f41378d4",
+      "url": "https://github.com/pschatzmann/arduino-audio-tools.git"
+    },
+    {
+      "name": "arduino-espeak-ng",
+      "commit": "3b016224076ed73cbfb62a5b46cd76abca44e37f",
+      "url": "https://github.com/pschatzmann/arduino-espeak-ng.git"
+    },
+    {
+      "name": "arduino-posix-fs",
+      "commit": "d6ad4dfd01d8028d9c78fdbeb6b7bd1b206f2754",
+      "url": "https://github.com/pschatzmann/arduino-posix-fs.git"
+    }
+  ],
+  "patches": [
+    "arduino-espeak-ng/src/espeak-ng-data.h: include only common tables, English initialization and Vietnamese data",
+    "arduino-espeak-ng/arduino/config-espk.h: default ESPEAK_LOGGING=0 to avoid per-buffer Serial flood"
+  ]
+}

@@ -1,0 +1,12 @@
+Removed Member From Class: ClassName=Sheet1 Member=LS1
+Added Component: Designator=MAX(HDR1X8)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetESP32-S3_J3_16 Pin=MAX-1
+Added Pin To Net: NetName=NetESP32-S3_J3_17 Pin=MAX-2
+Added Pin To Net: NetName=NetESP32-S3_J3_18 Pin=MAX-3
+Added Pin To Net: NetName=NetESP32-S3_J1_22 Pin=MAX-7
+Added Pin To Net: NetName=NetESP32-S3_J1_21 Pin=MAX-8
+Added Member To Class: ClassName=Sheet1 Member=Component MAX Header 8
+Added Room: Name=Sheet1

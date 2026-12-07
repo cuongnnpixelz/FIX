@@ -1,0 +1,32 @@
+{
+  "name": "sign-studio",
+  "version": "2.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:animation-import": "node --test scripts/external-animation.test.mjs",
+    "dev": "vite",
+    "dev:https": "vite --https",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node --env-file-if-exists=.env.local server/start.js",
+    "test": "node scripts/verify.mjs && node --test scripts/reliability.test.mjs scripts/hybrid.test.mjs scripts/hybrid-client.test.mjs scripts/fingerspelling.test.mjs scripts/tft-streamer.test.mjs && node scripts/test-esp32-bridge.mjs && node scripts/test-sign-learner.mjs && node scripts/test-tft-firmware.mjs",
+    "test:mobile": "node scripts/mobile-qa.mjs",
+    "test:recorded-mic": "node scripts/recorded-mic-browser.mjs",
+    "test:direct-mic": "node scripts/direct-mic-browser.mjs",
+    "mobile:mic": "node scripts/mobile-mic.mjs",
+    "test:tft": "node --test scripts/tft-streamer.test.mjs && node scripts/test-tft-firmware.mjs",
+    "test:tft-browser": "node scripts/tft-browser-qa.mjs",
+    "test:regression-browser": "node scripts/reliability-browser.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "three": "^0.186.1",
+    "vite": "^8.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "playwright": "^1.65.1"
+  }
+}
